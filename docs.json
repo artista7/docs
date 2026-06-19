@@ -1,0 +1,99 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Shadow Documentation",
+  "colors": {
+    "primary": "#0092B4",
+    "light": "#15B7D8",
+    "dark": "#0B6E88"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "pages": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Start Here",
+        "pages": [
+          "Journeys/User Journey Overview",
+          "Journeys/Enterprise Admin",
+          "Journeys/Enterprise Member",
+          "Journeys/Individual Free or Pro"
+        ]
+      },
+      {
+        "group": "Getting Started",
+        "pages": [
+          "Getting Started/System Requirements",
+          "Getting Started/Permissions",
+          "Getting Started/Connect Outlook",
+          "Getting Started/Connect Salesforce"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "Features/Dashboard",
+          "Features/Meeting Prep",
+          "Features/Live Meeting Assistant",
+          "Features/Meeting Review",
+          "Features/Action Items and Follow-Through",
+          "Features/Knowledge Base and Sources"
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/favicon.svg",
+    "dark": "/favicon.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "href": "https://shadowlabs.ai",
+        "label": "Website"
+      },
+      {
+        "label": "Support",
+        "href": "mailto:hello@shadowlabs.ai"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Contact Shadow",
+      "href": "mailto:hello@shadowlabs.ai"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://linkedin.com/company/shadowlabs"
+    }
+  },
+  "description": "Customer-facing documentation for Shadow onboarding, setup, and product overview."
+}
